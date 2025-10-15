@@ -1,0 +1,7 @@
+# Requirements for Whisper v3 with Hugging Face Transformers
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.20.0
+datasets[audio]
+librosa
+soundfile
